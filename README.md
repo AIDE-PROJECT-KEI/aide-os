@@ -1,4 +1,5 @@
 # aide-os
+   Documentation only. Core implementation is private (patent applications filed).
 The governance layer for safe AI systems. Identity persistence, policy enforcement, and model-agnostic control.
 AIDE OS — Governance Layer for Safe AI Systems
 AIDE OS is the governance layer that sits outside all LLMs.
